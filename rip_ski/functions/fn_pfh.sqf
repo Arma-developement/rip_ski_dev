@@ -212,13 +212,24 @@ if (_protect isNotEqualTo (_st getOrDefault ["protected", false])) then {
     [_u, !_protect] call RIP_SKI_fnc_setDamage;
 };
 
+// MP TEST: RIP_SKI_noLift = true keeps the unit at snow level (no lift), to see whether the
+// lift is what other players see buried
+if (RIP_SKI_noLift && {!_air}) then {_z = getTerrainHeightASL [_nx, _ny]};
 _pos = [_nx, _ny, _z];
 _st set ["pos", _pos];
 _st set ["vel", [_vh select 0, _vh select 1, _vz]];
 _st set ["air", _air];
-_u setDir _h;
-_u setPosASL _pos;
-_u setVelocity [_vh select 0, _vh select 1, (_vz max -4) min 4];
+private _netVel = [_vh select 0, _vh select 1, (_vz max -4) min 4];
+if (RIP_SKI_moveMode == 1) then {
+    // MP TEST: position, velocity and direction in ONE update, with the real velocity, which
+    // other machines extrapolate from (instead of three separate setDir/setPosASL/setVelocity)
+    private _dirV = [sin _h, cos _h, 0];
+    _u setVelocityTransformation [_pos, _pos, _netVel, _netVel, _dirV, _dirV, [0, 0, 1], [0, 0, 1], 1];
+} else {
+    _u setDir _h;
+    _u setPosASL _pos;
+    _u setVelocity _netVel;
+};
 
 // --- Postura (se ve en todos los clientes) ---
 private _anim = toLower animationState _u;
