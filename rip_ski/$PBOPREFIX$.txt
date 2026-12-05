@@ -1,0 +1,4 @@
+//<'rip_ski.pbo' properties via Mikero's dos tools, dll version 10.13>
+prefix=rip_ski;
+//PboType=Arma Addon;
+//</properties>

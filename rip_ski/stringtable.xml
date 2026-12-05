@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="RIP_SKI">
+    <Package name="rip_ski">
+        <Container name="Items">
+            <Key ID="STR_RIP_SKI_Skis">
+                <Original>Esquíes (RIP)</Original>
+                <Spanish>Esquíes (RIP)</Spanish>
+                <English>Skis (RIP)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SkisDesc">
+                <Original>Par de esquíes con fijaciones. Autointeracción &gt; Equipo &gt; Esquíes para ponértelos sobre la nieve.</Original>
+                <Spanish>Par de esquíes con fijaciones. Autointeracción &gt; Equipo &gt; Esquíes para ponértelos sobre la nieve.</Spanish>
+                <English>Pair of skis with bindings. Self-interaction &gt; Equipment &gt; Skis to put them on (on snow).</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Poles">
+                <Original>Bastones de esquí (RIP)</Original>
+                <Spanish>Bastones de esquí (RIP)</Spanish>
+                <English>Ski poles (RIP)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PolesDesc">
+                <Original>Par de bastones. Con ellos te impulsás mucho mejor en el plano (W).</Original>
+                <Spanish>Par de bastones. Con ellos te impulsás mucho mejor en el plano (W).</Spanish>
+                <English>Pair of poles. Lets you push yourself much better on flat ground (W).</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Skis_Black">
+                <Original>Esquíes (negros)</Original>
+                <Spanish>Esquíes (negros)</Spanish>
+                <English>Skis (black)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Poles_Black">
+                <Original>Bastones de esquí (negros)</Original>
+                <Spanish>Bastones de esquí (negros)</Spanish>
+                <English>Ski poles (black)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Skis_White">
+                <Original>Esquíes (blancos)</Original>
+                <Spanish>Esquíes (blancos)</Spanish>
+                <English>Skis (white)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Poles_White">
+                <Original>Bastones de esquí (blancos)</Original>
+                <Spanish>Bastones de esquí (blancos)</Spanish>
+                <English>Ski poles (white)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Skis_M81">
+                <Original>Esquíes (camuflado M81)</Original>
+                <Spanish>Esquíes (camuflado M81)</Spanish>
+                <English>Skis (M81 camo)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Poles_M81">
+                <Original>Bastones de esquí (camuflado M81)</Original>
+                <Spanish>Bastones de esquí (camuflado M81)</Spanish>
+                <English>Ski poles (M81 camo)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Skis_Snow">
+                <Original>Esquíes (camuflado nieve)</Original>
+                <Spanish>Esquíes (camuflado nieve)</Spanish>
+                <English>Skis (snow camo)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Poles_Snow">
+                <Original>Bastones de esquí (camuflado nieve)</Original>
+                <Spanish>Bastones de esquí (camuflado nieve)</Spanish>
+                <English>Ski poles (snow camo)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Skis_Wood">
+                <Original>Esquíes (madera vieja)</Original>
+                <Spanish>Esquíes (madera vieja)</Spanish>
+                <English>Skis (old wood)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Poles_Wood">
+                <Original>Bastones de esquí (madera vieja)</Original>
+                <Spanish>Bastones de esquí (madera vieja)</Spanish>
+                <English>Ski poles (old wood)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Box">
+                <Original>Caja de esquíes</Original>
+                <Spanish>Caja de esquíes</Spanish>
+                <English>Ski crate</English>
+            </Key>
+        </Container>
+        <Container name="Actions">
+            <Key ID="STR_RIP_SKI_Menu">
+                <Original>Esquíes</Original>
+                <Spanish>Esquíes</Spanish>
+                <English>Skis</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PutOn">
+                <Original>Ponerse los esquíes</Original>
+                <Spanish>Ponerse los esquíes</Spanish>
+                <English>Put on skis</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_TakeOff">
+                <Original>Sacarse los esquíes</Original>
+                <Spanish>Sacarse los esquíes</Spanish>
+                <English>Take off skis</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_NoSnow">
+                <Original>Acá no hay nieve</Original>
+                <Spanish>Acá no hay nieve</Spanish>
+                <English>There is no snow here</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Crash">
+                <Original>¡Te caíste!</Original>
+                <Spanish>¡Te caíste!</Spanish>
+                <English>You fell!</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Help">
+                <Original>&lt;t size='1.1'&gt;Esquíes puestos&lt;/t&gt;&lt;br/&gt;W: impulsarte con los bastones&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar</Original>
+                <Spanish>&lt;t size='1.1'&gt;Esquíes puestos&lt;/t&gt;&lt;br/&gt;W: impulsarte con los bastones&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar</Spanish>
+                <English>&lt;t size='1.1'&gt;Skis on&lt;/t&gt;&lt;br/&gt;W: push with poles&lt;br/&gt;S: brake&lt;br/&gt;A / D: turn&lt;br/&gt;Shift: tuck (faster)&lt;br/&gt;V: jump</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_HelpNoPoles">
+                <Original>&lt;t size='1.1'&gt;Esquíes puestos (sin bastones)&lt;/t&gt;&lt;br/&gt;W: patinar (lento)&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar</Original>
+                <Spanish>&lt;t size='1.1'&gt;Esquíes puestos (sin bastones)&lt;/t&gt;&lt;br/&gt;W: patinar (lento)&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar</Spanish>
+                <English>&lt;t size='1.1'&gt;Skis on (no poles)&lt;/t&gt;&lt;br/&gt;W: skate (slow)&lt;br/&gt;S: brake&lt;br/&gt;A / D: turn&lt;br/&gt;Shift: tuck (faster)&lt;br/&gt;V: jump</English>
+            </Key>
+        </Container>
+        <Container name="Settings">
+            <Key ID="STR_RIP_SKI_Cat">
+                <Original>RIP - Esquíes</Original>
+                <Spanish>RIP - Esquíes</Spanish>
+                <English>RIP - Skis</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_KeyToggle">
+                <Original>Ponerse / sacarse los esquíes</Original>
+                <Spanish>Ponerse / sacarse los esquíes</Spanish>
+                <English>Put on / take off skis</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetAny">
+                <Original>Esquiar en cualquier superficie</Original>
+                <Spanish>Esquiar en cualquier superficie</Spanish>
+                <English>Ski on any surface</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetAnyTip">
+                <Original>Activado (por defecto): se esquía en cualquier suelo, sirve para mapas blancos cuyo suelo no figura como nieve. Si lo apagás, solo se esquía sobre nieve y fuera de ella los esquíes frenan.</Original>
+                <Spanish>Activado (por defecto): se esquía en cualquier suelo, sirve para mapas blancos cuyo suelo no figura como nieve. Si lo apagás, solo se esquía sobre nieve y fuera de ella los esquíes frenan.</Spanish>
+                <English>On (default): ski on any ground, useful for white maps whose ground is not tagged as snow. If off, only snow works and skis brake hard outside it.</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetMax">
+                <Original>Velocidad máxima (km/h)</Original>
+                <Spanish>Velocidad máxima (km/h)</Spanish>
+                <English>Max speed (km/h)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetMaxTip">
+                <Original>Tope de velocidad bajando.</Original>
+                <Spanish>Tope de velocidad bajando.</Spanish>
+                <English>Speed cap when going downhill.</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetCrash">
+                <Original>Velocidad de caída al chocar (km/h)</Original>
+                <Spanish>Velocidad de caída al chocar (km/h)</Spanish>
+                <English>Crash fall speed (km/h)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetCrashTip">
+                <Original>Si chocás contra algo más rápido que esto, te caés y te sacás los esquíes. Más lento, solo te frenás.</Original>
+                <Spanish>Si chocás contra algo más rápido que esto, te caés y te sacás los esquíes. Más lento, solo te frenás.</Spanish>
+                <English>Hitting something faster than this makes you fall and lose your skis. Slower, you just stop.</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetLift">
+                <Original>Altura del esquiador (m)</Original>
+                <Spanish>Altura del esquiador (m)</Spanish>
+                <English>Skier height (m)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetLiftTip">
+                <Original>Ajuste extra de altura del jugador al esquiar (se mide solo, normalmente 0). Si igual se hunde, subilo; si flota, bajalo.</Original>
+                <Spanish>Ajuste extra de altura del jugador al esquiar (se mide solo, normalmente 0). Si igual se hunde, subilo; si flota, bajalo.</Spanish>
+                <English>Extra height adjustment while skiing (measured automatically, normally 0). Raise if sinking, lower if floating.</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetSkiLift">
+                <Original>Altura de los esquíes (m)</Original>
+                <Spanish>Altura de los esquíes (m)</Spanish>
+                <English>Ski height (m)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetSkiLiftTip">
+                <Original>Sube o baja solo los esquíes respecto de las botas.</Original>
+                <Spanish>Sube o baja solo los esquíes respecto de las botas.</Spanish>
+                <English>Raises or lowers only the skis relative to the boots.</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetDebug">
+                <Original>Mostrar velocidad (depuración)</Original>
+                <Spanish>Mostrar velocidad (depuración)</Spanish>
+                <English>Show speed (debug)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetDebugTip">
+                <Original>Muestra en pantalla la velocidad, la pendiente y si estás en nieve o en el aire mientras esquiás.</Original>
+                <Spanish>Muestra en pantalla la velocidad, la pendiente y si estás en nieve o en el aire mientras esquiás.</Spanish>
+                <English>Shows speed, slope and snow/air status on screen while skiing.</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetDmg">
+                <Original>Daño al caerse (ACE Medical)</Original>
+                <Spanish>Daño al caerse (ACE Medical)</Spanish>
+                <English>Fall damage (ACE Medical)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetDmgTip">
+                <Original>Al caerse por un choque o un mal aterrizaje te lastimás (piernas o cuerpo), según la velocidad.</Original>
+                <Spanish>Al caerse por un choque o un mal aterrizaje te lastimás (piernas o cuerpo), según la velocidad.</Spanish>
+                <English>Crashing or landing badly injures you (legs or body), depending on speed.</English>
+            </Key>
+        </Container>
+    </Package>
+</Project>
