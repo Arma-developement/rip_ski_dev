@@ -3,6 +3,22 @@
 Build: `.\build.ps1` makes `D:\Dev\Mods\DevLocal\@rip_skis_dev`. Load it **instead of** the
 released `@rip_skis`, on the server and on every client.
 
+## Cause found (2026-12-05)
+
+The three ski poses were made without the ~0.9 m the Arma soldier's skeleton needs to stand on
+its feet (the model's origin is near the pelvis). With skis off, `switchMove "RIP_SKI_Stance"`
+put the pelvis at 0.01 instead of 0.92, and the foot at -0.95 instead of -0.09. RIP hides it by
+lifting the unit on the skier's machine; other machines keep the unit on the ground, so they
+see it buried to the waist.
+
+Fix: every bone in the three `.rtm` files is raised by **0.768 m** (`tools/rtm.js`). That's
+0.863 m (the foot difference) + 0.035 (`RIP_SKI_skiThick`) − 0.13 (`RIP_SKI_bootGap`), the
+same height RIP's lift gave on the skier's machine. RIP's own lift measurement then comes out
+at about zero, so no script change is needed for the height.
+
+Check in SP with skis off: after `player switchMove "RIP_SKI_Stance"` the pelvis should be at
+about 0.78 and the foot at about -0.18 (`player selectionPosition "pelvis"` / `"leftfoot"`).
+
 ## Switches (debug console, no rebuild)
 
 | Variable | Set on | Default | Meaning |
