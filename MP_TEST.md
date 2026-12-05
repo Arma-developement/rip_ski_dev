@@ -51,3 +51,19 @@ With 0.768 m, RIP's measured lift still came out at 0.23 (ATL 0.16) and the boot
 - `RIP_SKI_fixedLift` (XEH_preInit) replaces the measured lift with `bootGap - skiThick`, so the
   unit sits at snow level (ATL 0) on every machine. `-1` restores the measured lift.
 - The pelvis is raised by **0.998 m** = 0.768 + 0.16 (the lost lift) + 0.10 (boots onto the skis), then 3 cm lower after an SP check (boots were 3 cm above the bindings).
+
+## Third try: ski and pole jitter on remote skiers
+
+Seen in MP: movement smooth and the height right, but other players saw the skis and poles
+jump ahead of and behind the skier. Attached objects follow a remote unit's network position,
+while its body is drawn where the engine smooths it to.
+
+`RIP_SKI_propMode` (set on the **watcher's** machine, default `1`):
+- `1`: the skis and poles aren't attached. Every frame they are placed at the body's drawn
+  transform (`modelToWorldVisualWorld`, `vectorModelToWorldVisual`). The poles' grip is still
+  taken from the hand-bone anchors, measured in the body's frame. Beyond `RIP_SKI_animDist`
+  (250 m) the props are attached once where they are, as before.
+- `0`: Roul's original `attachTo` every frame.
+
+To try: B watches A ski past and toggles `RIP_SKI_propMode` between 1 and 0 in the debug
+console (local exec). Look at the skis under the boots and the poles in the hands.

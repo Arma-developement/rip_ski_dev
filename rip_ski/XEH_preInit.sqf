@@ -92,6 +92,7 @@ RIP_SKI_slideEvery = 3.2;       // s entre clips de deslizamiento (clip de 4 s c
 RIP_SKI_moveMode = 1;     // skier's machine: 1 = setVelocityTransformation, 0 = original setDir/setPosASL/setVelocity
 RIP_SKI_noLift = false;   // skier's machine: true = no lift, the unit stays at snow level
 RIP_SKI_netDebug = false; // any machine: true = readout over every skier nearby (height, speed, pose)
+RIP_SKI_propMode = 1;     // watcher's machine: 1 = skis/poles placed each frame where the body is drawn, 0 = original attachTo
 
 // --- Opciones (menu de CBA: Configurar addons > RIP - Esquies) ---
 private _cat = localize "STR_RIP_SKI_Cat";

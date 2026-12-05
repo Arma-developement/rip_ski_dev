@@ -14,5 +14,13 @@ private _z = _feetZ - _height + RIP_SKI_skiThick + RIP_SKI_skiLift;   // origen 
 {
     _x params ["_obj", "_pt"];
     private _f = _u selectionPosition _pt;
-    _obj attachTo [_u, [_f select 0, (_f select 1) + _fwd, _z]];
+    private _off = [_f select 0, (_f select 1) + _fwd, _z];
+    if (RIP_SKI_propMode in [1, true]) then {
+        // MP FIX: placed every frame where the body is DRAWN. Attached objects follow a remote
+        // unit's network position instead, so they drift ahead of and behind the body.
+        if (!isNull attachedTo _obj) then {detach _obj};
+        _obj setPosWorld (_u modelToWorldVisualWorld _off);
+    } else {
+        _obj attachTo [_u, _off];
+    };
 } forEach [[_sL, _pts select 0], [_sR, _pts select 1]];
