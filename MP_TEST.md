@@ -67,3 +67,5 @@ while its body is drawn where the engine smooths it to.
 
 To try: B watches A ski past and toggles `RIP_SKI_propMode` between 1 and 0 in the debug
 console (local exec). Look at the skis under the boots and the poles in the hands.
+
+Result (2026-12-05, MP): with mode 1 the skis and poles no longer jitter for the watcher. All three MP problems (burial, movement jitter, prop jitter) are fixed.
