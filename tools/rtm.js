@@ -1,7 +1,10 @@
 // Reads a binarised Arma RTM (BMTR v5) and optionally raises the whole pose.
 // Layout from https://wiki.arma3.io/topics/Rtm_Binarised_File_Format.html
-//   node rtm.js <file.rtm>                    print header, frame times and a few bones
-//   node rtm.js <in.rtm> <out.rtm> <dy>       write a copy with every bone moved up by dy metres
+//   node rtm.js <file.rtm>                        print header, frame times and a few bones
+//   node rtm.js <in.rtm> <out.rtm> <dy> [bones]   write a copy with the root bone moved up by dy m
+// Bone translations are relative to the parent bone, so raising the root (pelvis, the default)
+// raises the whole body; raising every bone would add up down each limb. [bones] is a
+// comma-separated list to override.
 // Compressed (LZO) frames are read, and written back uncompressed (flag 0, allowed in v5).
 'use strict';
 const fs = require('fs');
@@ -138,7 +141,7 @@ function write(buf, r) {
     return Buffer.concat(parts);
 }
 
-const [, , inFile, outFile, dyArg] = process.argv;
+const [, , inFile, outFile, dyArg, boneArg] = process.argv;
 const buf = fs.readFileSync(inFile);
 const r = parse(buf);
 // translation of bone b in frame f: 3 halves after the 4-short quaternion
@@ -155,13 +158,15 @@ if (!outFile) {
     console.log('lowest bone Y over all frames:', minY.toFixed(3));
 } else {
     const dy = parseFloat(dyArg);
+    const names = (boneArg || 'pelvis').split(',');
+    const idx = names.map(n => { const i = r.bones.indexOf(n); if (i < 0) throw new Error('no bone ' + n); return i; });
     let worst = 0;
-    for (const fr of r.frames) for (let b = 0; b < fr.count; b++) {
+    for (const fr of r.frames) for (const b of idx) {
         const at = b * 14 + 8 + 2; // Y (up)
         const y = halfToFloat(fr.data.readUInt16LE(at)), h = floatToHalf(y + dy);
         worst = Math.max(worst, Math.abs(halfToFloat(h) - (y + dy)));
         fr.data.writeUInt16LE(h, at);
     }
     fs.writeFileSync(outFile, write(buf, r));
-    console.log(`wrote ${outFile}: ${r.nFrames} frames x ${r.bones.length} bones raised by ${dy} m (worst rounding ${worst.toFixed(4)} m)`);
+    console.log(`wrote ${outFile}: ${names.join(',')} raised by ${dy} m in ${r.nFrames} frames (worst rounding ${worst.toFixed(4)} m)`);
 }

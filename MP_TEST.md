@@ -11,7 +11,7 @@ put the pelvis at 0.01 instead of 0.92, and the foot at -0.95 instead of -0.09. 
 lifting the unit on the skier's machine; other machines keep the unit on the ground, so they
 see it buried to the waist.
 
-Fix: every bone in the three `.rtm` files is raised by **0.768 m** (`tools/rtm.js`). That's
+Fix: the **pelvis** (the root bone; the rest are relative to their parent) in the three `.rtm` files is raised by **0.768 m** (`tools/rtm.js`). That is
 0.863 m (the foot difference) + 0.035 (`RIP_SKI_skiThick`) − 0.13 (`RIP_SKI_bootGap`), the
 same height RIP's lift gave on the skier's machine. RIP's own lift measurement then comes out
 at about zero, so no script change is needed for the height.
