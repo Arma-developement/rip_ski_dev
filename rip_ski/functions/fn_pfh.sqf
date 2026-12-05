@@ -220,7 +220,7 @@ _st set ["pos", _pos];
 _st set ["vel", [_vh select 0, _vh select 1, _vz]];
 _st set ["air", _air];
 private _netVel = [_vh select 0, _vh select 1, (_vz max -4) min 4];
-if (RIP_SKI_moveMode == 1) then {
+if (RIP_SKI_moveMode in [1, true]) then {
     // MP TEST: position, velocity and direction in ONE update, with the real velocity, which
     // other machines extrapolate from (instead of three separate setDir/setPosASL/setVelocity)
     private _dirV = [sin _h, cos _h, 0];
