@@ -14,7 +14,10 @@ if (stance _u == "STAND") then {
 };
 _u setVariable ["RIP_SKI_poles", _poles, true];
 _u setVariable ["RIP_SKI_push", false, true];
-_u setVariable ["RIP_SKI_lift", missionNamespace getVariable ["RIP_SKI_liftCache", 0], true];
+// MP FIX: a fixed lift (RIP_SKI_fixedLift) when set, instead of measuring it
+private _fixed = RIP_SKI_fixedLift >= 0;
+private _lift0 = [missionNamespace getVariable ["RIP_SKI_liftCache", 0], RIP_SKI_fixedLift] select _fixed;
+_u setVariable ["RIP_SKI_lift", _lift0, true];
 [_u] call RIP_SKI_fnc_gunStow;   // el arma va cruzada en el pecho
 _u setVariable ["RIP_SKI_on", true, true];
 [_u, false] call RIP_SKI_fnc_setDamage;   // sin dano mientras se acomoda la altura
@@ -24,7 +27,7 @@ private _pos = getPosASL _u;
 _pos set [2, getTerrainHeightASL _pos];
 RIP_SKI_st = createHashMapFromArray [
     ["unit", _u], ["heading", getDir _u], ["pos", _pos], ["vel", (velocity _u) vectorMultiply 0.5], ["air", false],
-    ["jumpT", 0], ["animT", time + 1], ["pushT", 0], ["anim", "RIP_SKI_Stance"], ["lift", missionNamespace getVariable ["RIP_SKI_liftCache", 0]], ["liftT", time + 0.3], ["liftStart", time + 0.3], ["liftFixed", !isNil "RIP_SKI_liftCache"], ["protectT", time + 2], ["protected", true]
+    ["jumpT", 0], ["animT", time + 1], ["pushT", 0], ["anim", "RIP_SKI_Stance"], ["lift", _lift0], ["liftT", time + 0.3], ["liftStart", time + 0.3], ["liftFixed", _fixed || {!isNil "RIP_SKI_liftCache"}], ["protectT", time + 2], ["protected", true]
 ];
 if (isNil "RIP_SKI_pfh") then {
     RIP_SKI_pfh = [RIP_SKI_fnc_pfh, 0] call CBA_fnc_addPerFrameHandler;

@@ -53,6 +53,11 @@ RIP_SKI_skiFwdStance = -0.05;   // negativo = esqui mas atras (la bota queda en 
 RIP_SKI_skiFwdTuck = -0.05;
 RIP_SKI_skiThick = 0.035;       // grosor esqui + fijacion: la bota queda encima
 RIP_SKI_bootGap = 0.13;         // medido en el juego: cuanto hay que bajar el cuerpo para que la bota apoye en la fijacion
+// MP FIX: the ski poses now stand on their own (pelvis raised in the .rtm files), so the unit stays
+// at snow level: a fixed lift that cancels skiThick - bootGap, instead of the measured one. Other
+// machines always draw the unit at ground level, so any lift here is what they'd see buried.
+// Set to -1 to go back to the measured lift.
+RIP_SKI_fixedLift = RIP_SKI_bootGap - RIP_SKI_skiThick;
 // Bastones: posicion/orientacion respecto de cada mano, por postura y a lo largo del impulso
 #include "pose_data.hpp"
 // Bastones: MISMO metodo que RIP Flags (validado en el juego). Un ancla invisible va pegada al hueso

@@ -11,7 +11,7 @@ put the pelvis at 0.01 instead of 0.92, and the foot at -0.95 instead of -0.09. 
 lifting the unit on the skier's machine; other machines keep the unit on the ground, so they
 see it buried to the waist.
 
-Fix: the **pelvis** (the root bone; the rest are relative to their parent) in the three `.rtm` files is raised by **0.768 m** (`tools/rtm.js`). That is
+Fix (first try): the **pelvis** (the root bone; the rest are relative to their parent) raised by **0.768 m** (`tools/rtm.js`). That is
 0.863 m (the foot difference) + 0.035 (`RIP_SKI_skiThick`) − 0.13 (`RIP_SKI_bootGap`), the
 same height RIP's lift gave on the skier's machine. RIP's own lift measurement then comes out
 at about zero, so no script change is needed for the height.
@@ -43,3 +43,11 @@ What the numbers tell us:
 - B's ATL matches A's but A still looks buried: the pose itself draws low on B's machine, so
   look at the animations.
 - B's speed jumping between 0 and the real speed: the jitter comes from extrapolation.
+
+## Second try (after the SP ski test)
+
+With 0.768 m, RIP's measured lift still came out at 0.23 (ATL 0.16) and the boots went at least
+10 cm through the skis. Now:
+- `RIP_SKI_fixedLift` (XEH_preInit) replaces the measured lift with `bootGap - skiThick`, so the
+  unit sits at snow level (ATL 0) on every machine. `-1` restores the measured lift.
+- The pelvis is raised by **1.028 m** = 0.768 + 0.16 (the lost lift) + 0.10 (boots onto the skis).
