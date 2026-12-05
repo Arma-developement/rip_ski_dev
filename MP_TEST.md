@@ -69,3 +69,10 @@ To try: B watches A ski past and toggles `RIP_SKI_propMode` between 1 and 0 in t
 console (local exec). Look at the skis under the boots and the poles in the hands.
 
 Result (2026-12-05, MP): with mode 1 the skis and poles no longer jitter for the watcher. All three MP problems (burial, movement jitter, prop jitter) are fixed.
+
+## Switches removed (2026-12-05)
+
+After the MP tests passed, `RIP_SKI_moveMode`, `RIP_SKI_noLift`, `RIP_SKI_netDebug` and `RIP_SKI_propMode`
+were removed: the fixed behaviour (setVelocityTransformation, props placed at the drawn body) is
+now the only one, and the readout is gone. The sections above describe the tests as they were run.
+`RIP_SKI_fixedLift` stays: it is part of the fix, not a test switch.

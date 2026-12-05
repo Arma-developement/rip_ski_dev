@@ -18,17 +18,15 @@ private _cam = positionCameraToWorld [0, 0, 0];
         private _nM = _u vectorWorldToModel _nW;
         private _dM = vectorNormalized ([0, 1, 0] vectorDiff (_nM vectorMultiply (_nM select 1)));
         // MP FIX: placed (not attached) skis take world vectors, at the body's drawn orientation
-        if (RIP_SKI_propMode in [1, true]) then {
-            _dM = _u vectorModelToWorldVisual _dM;
-            _nM = _u vectorModelToWorldVisual _nM;
-        };
-        _sL setVectorDirAndUp [_dM, _nM];
-        _sR setVectorDirAndUp [_dM, _nM];
+        private _dW = _u vectorModelToWorldVisual _dM;
+        private _uW = _u vectorModelToWorldVisual _nM;
+        _sL setVectorDirAndUp [_dW, _uW];
+        _sR setVectorDirAndUp [_dW, _uW];
         // Bastones (cada cuadro: el corrimiento respecto del cuerpo depende de como gira la mano)
         if (!isNull _pL) then {[_u, _pL, _pR, _aL, _aR] call RIP_SKI_fnc_attachPoles};
     } else {
         // MP FIX: placed props aren't updated out here, so pin them to the body where they are
-        if (!isNull _u && {RIP_SKI_propMode in [1, true]} && {isNull attachedTo (_p select 0)}) then {
+        if (!isNull _u && {isNull attachedTo (_p select 0)}) then {
             {
                 if (!isNull _x) then {
                     private _d = _u vectorWorldToModelVisual vectorDirVisual _x;
