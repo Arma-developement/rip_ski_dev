@@ -50,4 +50,4 @@ With 0.768 m, RIP's measured lift still came out at 0.23 (ATL 0.16) and the boot
 10 cm through the skis. Now:
 - `RIP_SKI_fixedLift` (XEH_preInit) replaces the measured lift with `bootGap - skiThick`, so the
   unit sits at snow level (ATL 0) on every machine. `-1` restores the measured lift.
-- The pelvis is raised by **1.028 m** = 0.768 + 0.16 (the lost lift) + 0.10 (boots onto the skis).
+- The pelvis is raised by **0.998 m** = 0.768 + 0.16 (the lost lift) + 0.10 (boots onto the skis), then 3 cm lower after an SP check (boots were 3 cm above the bindings).
