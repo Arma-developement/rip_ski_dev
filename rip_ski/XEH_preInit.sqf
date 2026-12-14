@@ -18,6 +18,42 @@ RIP_SKI_poleItems = [
     ["RIP_SkiPoles_Wood", "\rip_ski\data\rip_skipole_wood_co.paa"]
 ];
 
+// --- IA con esquies ---
+// Marco del cuerpo para ubicar esquies/bastones: [origenMundo, rumbo]. Para el esquiador propio el rumbo es el
+// de la fisica (el mouse ya no los hace girar como trompo); para los demas, el rumbo dibujado.
+RIP_SKI_v2w = {params ["_fr", "_v"]; private _h = _fr select 1; [(_v select 0) * cos _h + (_v select 1) * sin _h, -(_v select 0) * sin _h + (_v select 1) * cos _h, _v select 2]};
+RIP_SKI_w2v = {params ["_fr", "_v"]; private _h = _fr select 1; [(_v select 0) * cos _h - (_v select 1) * sin _h, (_v select 0) * sin _h + (_v select 1) * cos _h, _v select 2]};
+RIP_SKI_m2w = {params ["_fr", "_p"]; (_fr select 0) vectorAdd ([_fr, _p] call RIP_SKI_v2w)};
+RIP_SKI_hopHeight = 0;        // m: saltito automatico al ponerse los esquies (0 = no; no corregia a los demas clientes)
+// Altura FIJA: la unidad queda en la nieve (0 m) en todas las maquinas y la animacion pone el cuerpo a la altura
+// justa. Asi los demas clientes (que dejan a la unidad remota apoyada en el suelo) lo ven igual. -1 = medir como antes.
+RIP_SKI_footprint = [[0.3, 0.2], [0.3, -0.2], [-0.3, 0.2], [-0.3, -0.2]];   // m [adelante, costado]: huella de los pies (pendientes)
+RIP_SKI_netDither = 0.15;     // m/s: temblor alternado en la velocidad vertical enviada, para que la red actualice mas seguido (0 = no)
+RIP_SKI_poleSmooth = 20;      // suavizado de los bastones de OTROS jugadores (mas alto = menos suave)
+RIP_SKI_fixedLift = 0.095;    // = bootGap - skiThick: anula esos terminos (unidad a 0 m + bodyLift)
+RIP_SKI_hopDelay = 2;         // s despues de ponerselos (con 1 s los otros clientes todavia no lo veian)
+RIP_SKI_carUp = 2.0;          // el portador invisible va 2 m arriba del esquiador (no toca el piso); = FFV_UP de gen_ski_vehicle.py
+// Apoyo de tiro con los bastones (bastones en X)
+RIP_SKI_poleLen = 1.2;         // m del puno a la punta
+RIP_SKI_restFwd = 0.05;        // el cruce, adelante de la mano de apoyo (m)
+RIP_SKI_restDrop = 0.07;       // y debajo (donde apoya el guardamanos)
+RIP_SKI_restOver = 0.12;       // el puno pasa el cruce
+RIP_SKI_restTipFwd = 0.25;     // puntas: adelante del cruce
+RIP_SKI_restTipSide = 0.38;    // y separadas a cada lado
+RIP_SKI_restTipFwdStand = 0.35;   // de pie: puntas mas adelante
+RIP_SKI_restTipSideStand = 0.62;  // y mas abiertas (bastones mas acostados, no tapan la mira)
+RIP_SKI_restOverStand = 0.04;     // y el puno casi no pasa el cruce
+RIP_SKI_restSideStand = -0.02;    // y el cruce 2 cm a la izquierda (centrado con el arma)
+RIP_SKI_restSideKneel = -0.03;    // rodilla en tierra: el cruce 3 cm a la izquierda
+RIP_SKI_restSink = 0.06;       // hundidas en la nieve
+RIP_SKI_kneelSkiLYaw = 20;        // rodilla en tierra: esqui izquierdo girado a la derecha (grados)
+RIP_SKI_kneelSkiLFwd = 0.03;      // y adelantado (m)
+RIP_SKI_swayMove = 1.2;       // arma afuera en movimiento: balanceo extra (1.2 = hasta 2.2 veces el normal)
+RIP_SKI_swaySpeed = 12;       // m/s con los que llega al maximo
+RIP_SKI_ffvAdj = 0;           // ajuste fino de altura con el arma en las manos (m; se puede probar desde la consola)
+RIP_SKI_aiMaxSpeed = 35;        // km/h: la IA frena si va mas rapido
+RIP_SKI_aiArrive = 5;           // m: a esta distancia del destino se frena y se queda
+
 // --- Fisica del deslizamiento ---
 RIP_SKI_gravity = 9.81;
 RIP_SKI_mu = 0.05;              // rozamiento sobre nieve (menos = resbala mas)
@@ -52,6 +88,7 @@ RIP_SKI_footPoints = [["leftfoot", "rightfoot"], ["lefttoebase", "righttoebase"]
 RIP_SKI_skiFwdStance = -0.05;   // negativo = esqui mas atras (la bota queda en la fijacion)
 RIP_SKI_skiFwdTuck = -0.05;
 RIP_SKI_skiThick = 0.035;       // grosor esqui + fijacion: la bota queda encima
+RIP_SKI_minRide = -0.02;        // la unidad nunca queda mas de 2 cm bajo el suelo (evita dano del juego)
 RIP_SKI_bootGap = 0.13;         // medido en el juego: cuanto hay que bajar el cuerpo para que la bota apoye en la fijacion
 // Bastones: posicion/orientacion respecto de cada mano, por postura y a lo largo del impulso
 #include "pose_data.hpp"
@@ -92,7 +129,8 @@ private _cat = localize "STR_RIP_SKI_Cat";
 ["RIP_SKI_skiLift", "SLIDER", [localize "STR_RIP_SKI_SetSkiLift", localize "STR_RIP_SKI_SetSkiLiftTip"], _cat, [-1.5, 1.5, 0, 3], 1, {
     if (!isNil "RIP_SKI_watched") then {RIP_SKI_watched apply {_x set [2, -1]}};
 }] call CBA_fnc_addSetting;
-["RIP_SKI_debug", "CHECKBOX", [localize "STR_RIP_SKI_SetDebug", localize "STR_RIP_SKI_SetDebugTip"], _cat, true, 0, {
+["RIP_SKI_debug", "CHECKBOX", [localize "STR_RIP_SKI_SetDebug", localize "STR_RIP_SKI_SetDebugTip"], _cat, false, 0, {
     if (!_this) then {ctrlDelete (uiNamespace getVariable ["RIP_SKI_hud", controlNull])};
 }] call CBA_fnc_addSetting;
+["RIP_SKI_slideVol", "SLIDER", [localize "STR_RIP_SKI_SetVol", localize "STR_RIP_SKI_SetVolTip"], _cat, [0, 100, 60, 0], 0] call CBA_fnc_addSetting;
 ["RIP_SKI_crashDamage", "CHECKBOX", [localize "STR_RIP_SKI_SetDmg", localize "STR_RIP_SKI_SetDmgTip"], _cat, true, 1] call CBA_fnc_addSetting;

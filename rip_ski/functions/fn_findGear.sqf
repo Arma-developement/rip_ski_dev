@@ -1,8 +1,13 @@
 /*
  * RIP_SKI_fnc_findGear
- * [unidad] -> [texturaEsquies o "", texturaBastones o ""] segun lo que lleve en el inventario.
+ * [unidad] -> [texturaEsquies o "", texturaBastones o ""] segun la mochila de esqui o lo que lleve en el inventario.
  */
 params ["_u"];
+// Mochila de esqui: los esquies y bastones salen de la mochila (con sus colores), sin items en el inventario
+private _bp = backpack _u;
+if (_bp != "" && {isText (configFile >> "CfgVehicles" >> _bp >> "RIP_SKI_skiTex")}) exitWith {
+    [getText (configFile >> "CfgVehicles" >> _bp >> "RIP_SKI_skiTex"), getText (configFile >> "CfgVehicles" >> _bp >> "RIP_SKI_poleTex")]
+};
 private _all = items _u;
 private _find = {
     params ["_list"];

@@ -3,9 +3,9 @@
     <Package name="rip_ski">
         <Container name="Items">
             <Key ID="STR_RIP_SKI_Skis">
-                <Original>Esquíes (RIP)</Original>
-                <Spanish>Esquíes (RIP)</Spanish>
-                <English>Skis (RIP)</English>
+                <Original>Esquíes (morado)</Original>
+                <Spanish>Esquíes (morado)</Spanish>
+                <English>Skis (purple)</English>
             </Key>
             <Key ID="STR_RIP_SKI_SkisDesc">
                 <Original>Par de esquíes con fijaciones. Autointeracción &gt; Equipo &gt; Esquíes para ponértelos sobre la nieve.</Original>
@@ -13,9 +13,9 @@
                 <English>Pair of skis with bindings. Self-interaction &gt; Equipment &gt; Skis to put them on (on snow).</English>
             </Key>
             <Key ID="STR_RIP_SKI_Poles">
-                <Original>Bastones de esquí (RIP)</Original>
-                <Spanish>Bastones de esquí (RIP)</Spanish>
-                <English>Ski poles (RIP)</English>
+                <Original>Bastones de esquí (morado)</Original>
+                <Spanish>Bastones de esquí (morado)</Spanish>
+                <English>Ski poles (purple)</English>
             </Key>
             <Key ID="STR_RIP_SKI_PolesDesc">
                 <Original>Par de bastones. Con ellos te impulsás mucho mejor en el plano (W).</Original>
@@ -105,14 +105,14 @@
                 <English>You fell!</English>
             </Key>
             <Key ID="STR_RIP_SKI_Help">
-                <Original>&lt;t size='1.1'&gt;Esquíes puestos&lt;/t&gt;&lt;br/&gt;W: impulsarte con los bastones&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar</Original>
-                <Spanish>&lt;t size='1.1'&gt;Esquíes puestos&lt;/t&gt;&lt;br/&gt;W: impulsarte con los bastones&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar</Spanish>
-                <English>&lt;t size='1.1'&gt;Skis on&lt;/t&gt;&lt;br/&gt;W: push with poles&lt;br/&gt;S: brake&lt;br/&gt;A / D: turn&lt;br/&gt;Shift: tuck (faster)&lt;br/&gt;V: jump</English>
+                <Original>&lt;t size='1.1'&gt;Esquíes puestos&lt;/t&gt;&lt;br/&gt;W: impulsarte con los bastones&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar&lt;br/&gt;Ctrl+Shift+G: sacar / guardar el arma&lt;br/&gt;C: apoyarte en los bastones (frenado)&lt;br/&gt;X: de pie / rodilla en tierra (apoyado)</Original>
+                <Spanish>&lt;t size='1.1'&gt;Esquíes puestos&lt;/t&gt;&lt;br/&gt;W: impulsarte con los bastones&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar&lt;br/&gt;Ctrl+Shift+G: sacar / guardar el arma&lt;br/&gt;C: apoyarte en los bastones (frenado)&lt;br/&gt;X: de pie / rodilla en tierra (apoyado)</Spanish>
+                <English>&lt;t size='1.1'&gt;Skis on&lt;/t&gt;&lt;br/&gt;W: push with poles&lt;br/&gt;S: brake&lt;br/&gt;A / D: turn&lt;br/&gt;Shift: tuck (faster)&lt;br/&gt;V: jump&lt;br/&gt;Ctrl+Shift+G: draw / holster weapon&lt;br/&gt;C: rest weapon on the poles (stopped)&lt;br/&gt;X: stand / kneel (while resting)</English>
             </Key>
             <Key ID="STR_RIP_SKI_HelpNoPoles">
-                <Original>&lt;t size='1.1'&gt;Esquíes puestos (sin bastones)&lt;/t&gt;&lt;br/&gt;W: patinar (lento)&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar</Original>
-                <Spanish>&lt;t size='1.1'&gt;Esquíes puestos (sin bastones)&lt;/t&gt;&lt;br/&gt;W: patinar (lento)&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar</Spanish>
-                <English>&lt;t size='1.1'&gt;Skis on (no poles)&lt;/t&gt;&lt;br/&gt;W: skate (slow)&lt;br/&gt;S: brake&lt;br/&gt;A / D: turn&lt;br/&gt;Shift: tuck (faster)&lt;br/&gt;V: jump</English>
+                <Original>&lt;t size='1.1'&gt;Esquíes puestos (sin bastones)&lt;/t&gt;&lt;br/&gt;W: patinar (lento)&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar&lt;br/&gt;Ctrl+Shift+G: sacar / guardar el arma</Original>
+                <Spanish>&lt;t size='1.1'&gt;Esquíes puestos (sin bastones)&lt;/t&gt;&lt;br/&gt;W: patinar (lento)&lt;br/&gt;S: frenar&lt;br/&gt;A / D: doblar&lt;br/&gt;Shift: agacharte (más rápido)&lt;br/&gt;V: saltar&lt;br/&gt;Ctrl+Shift+G: sacar / guardar el arma</Spanish>
+                <English>&lt;t size='1.1'&gt;Skis on (no poles)&lt;/t&gt;&lt;br/&gt;W: skate (slow)&lt;br/&gt;S: brake&lt;br/&gt;A / D: turn&lt;br/&gt;Shift: tuck (faster)&lt;br/&gt;V: jump&lt;br/&gt;Ctrl+Shift+G: draw / holster weapon</English>
             </Key>
         </Container>
         <Container name="Settings">
@@ -121,6 +121,573 @@
                 <Spanish>RIP - Esquíes</Spanish>
                 <English>RIP - Skis</English>
             </Key>
+            <Key ID="STR_RIP_SKI_AttrOn">
+                <Original>Esquíes puestos</Original>
+                <Spanish>Esquíes puestos</Spanish>
+                <English>Skis on</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_AttrOnTip">
+                <Original>La unidad arranca la misión con esquíes y bastones puestos (se le agregan si no los tiene). La IA esquía hacia sus waypoints o su lugar en la formación; si la tomás con Zeus esquiás vos.</Original>
+                <Spanish>La unidad arranca la misión con esquíes y bastones puestos (se le agregan si no los tiene). La IA esquía hacia sus waypoints o su lugar en la formación; si la tomás con Zeus esquiás vos.</Spanish>
+                <English>The unit starts the mission wearing skis and poles (added if missing). AI skis to its waypoints or formation slot; take it with Zeus to ski yourself.</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_AttrColor">
+                <Original>Color de esquíes y bastones</Original>
+                <Spanish>Color de esquíes y bastones</Spanish>
+                <English>Skis and poles color</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_AttrColorTip">
+                <Original>Qué color de esquíes y bastones se le da a la unidad marcada con "Esquíes puestos".</Original>
+                <Spanish>Qué color de esquíes y bastones se le da a la unidad marcada con "Esquíes puestos".</Spanish>
+                <English>Which skis and poles color the unit marked with "Skis on" gets.</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ColRip">
+                <Original>Morado</Original>
+                <Spanish>Morado</Spanish>
+                <English>Purple</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ColBlack">
+                <Original>Negro</Original>
+                <Spanish>Negro</Spanish>
+                <English>Black</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ColWhite">
+                <Original>Blanco</Original>
+                <Spanish>Blanco</Spanish>
+                <English>White</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ColM81">
+                <Original>Camuflado M81</Original>
+                <Spanish>Camuflado M81</Spanish>
+                <English>M81 camo</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ColSnow">
+                <Original>Camuflado nieve</Original>
+                <Spanish>Camuflado nieve</Spanish>
+                <English>Snow camo</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ColWood">
+                <Original>Madera vieja</Original>
+                <Spanish>Madera vieja</Spanish>
+                <English>Old wood</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ColRandom">
+                <Original>Al azar</Original>
+                <Spanish>Al azar</Spanish>
+                <English>Random</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ZeusModule">
+                <Original>Esquíes (poner / sacar)</Original>
+                <Spanish>Esquíes (poner / sacar)</Spanish>
+                <English>Skis (put on / take off)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ZeusTitle">
+                <Original>Ponerle esquíes</Original>
+                <Spanish>Ponerle esquíes</Spanish>
+                <English>Put skis on</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ZeusGroup">
+                <Original>A todo el grupo</Original>
+                <Spanish>A todo el grupo</Spanish>
+                <English>Whole group</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ZeusNoUnit">
+                <Original>Poné el módulo sobre una unidad</Original>
+                <Spanish>Poné el módulo sobre una unidad</Spanish>
+                <English>Place the module on a unit</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ZeusOn">
+                <Original>Esquíes puestos</Original>
+                <Spanish>Esquíes puestos</Spanish>
+                <English>Skis on</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ZeusOff">
+                <Original>Esquíes sacados</Original>
+                <Spanish>Esquíes sacados</Spanish>
+                <English>Skis off</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Sled">
+                <Original>Esquiador (vehículo de prueba)</Original>
+                <Spanish>Esquiador (vehículo de prueba)</Spanish>
+                <English>Skier (test vehicle)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_AttrMode">
+                <Original>Modo de la IA</Original>
+                <Spanish>Modo de la IA</Spanish>
+                <English>AI mode</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_AttrModeTip">
+                <Original>Esquiador: la IA esquía con la física del mod. Vehículo con esquíes (prueba): la IA maneja un vehículo invisible con esquíes, con el manejo del juego (esquiva obstáculos y sigue caminos).</Original>
+                <Spanish>Esquiador: la IA esquía con la física del mod. Vehículo con esquíes (prueba): la IA maneja un vehículo invisible con esquíes, con el manejo del juego (esquiva obstáculos y sigue caminos).</Spanish>
+                <English>Skier: AI skis with the mod physics. Ski vehicle (test): AI drives an invisible vehicle with skis using the game's own driving (avoids obstacles, follows roads).</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ModeSkier">
+                <Original>Esquiador</Original>
+                <Spanish>Esquiador</Spanish>
+                <English>Skier</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_ModeSled">
+                <Original>Vehículo con esquíes (prueba)</Original>
+                <Spanish>Vehículo con esquíes (prueba)</Spanish>
+                <English>Ski vehicle (test)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Carrier">
+                <Original>Portador de esquiador</Original>
+                <Spanish>Portador de esquiador</Spanish>
+                <English>Skier carrier</English>
+            </Key>
+            <!-- BAG_KEYS -->
+            <Key ID="STR_RIP_SKI_Bag">
+                <Original>Mochila de esquí</Original>
+                <Spanish>Mochila de esquí</Spanish>
+                <English>Ski backpack</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack">
+                <Original>Mochila de montaña</Original>
+                <Spanish>Mochila de montaña</Spanish>
+                <English>Mountain backpack</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3">
+                <Original>Bolsón</Original>
+                <Spanish>Bolsón</Spanish>
+                <English>Duffel Bag</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_AX_Skis">
+                <Original>Esquíes</Original>
+                <Spanish>Esquíes</Spanish>
+                <English>Skis</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_AX_Poles">
+                <Original>Bastones</Original>
+                <Spanish>Bastones</Spanish>
+                <English>Poles</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_NoPoles">
+                <Original>Sin bastones</Original>
+                <Spanish>Sin bastones</Spanish>
+                <English>No poles</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_rip_rip">
+                <Original>Mochila de montaña (esquíes morados, bastones morados)</Original>
+                <Spanish>Mochila de montaña (esquíes morados, bastones morados)</Spanish>
+                <English>Mountain backpack (purple skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_rip_black">
+                <Original>Mochila de montaña (esquíes morados, bastones negros)</Original>
+                <Spanish>Mochila de montaña (esquíes morados, bastones negros)</Spanish>
+                <English>Mountain backpack (purple skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_rip_white">
+                <Original>Mochila de montaña (esquíes morados, bastones blancos)</Original>
+                <Spanish>Mochila de montaña (esquíes morados, bastones blancos)</Spanish>
+                <English>Mountain backpack (purple skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_rip_m81">
+                <Original>Mochila de montaña (esquíes morados, bastones camuflado M81)</Original>
+                <Spanish>Mochila de montaña (esquíes morados, bastones camuflado M81)</Spanish>
+                <English>Mountain backpack (purple skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_rip_snow">
+                <Original>Mochila de montaña (esquíes morados, bastones camuflado nieve)</Original>
+                <Spanish>Mochila de montaña (esquíes morados, bastones camuflado nieve)</Spanish>
+                <English>Mountain backpack (purple skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_rip_wood">
+                <Original>Mochila de montaña (esquíes morados, bastones madera vieja)</Original>
+                <Spanish>Mochila de montaña (esquíes morados, bastones madera vieja)</Spanish>
+                <English>Mountain backpack (purple skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_rip_none">
+                <Original>Mochila de montaña (esquíes morados, sin bastones)</Original>
+                <Spanish>Mochila de montaña (esquíes morados, sin bastones)</Spanish>
+                <English>Mountain backpack (purple skis, no poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_black_rip">
+                <Original>Mochila de montaña (esquíes negros, bastones morados)</Original>
+                <Spanish>Mochila de montaña (esquíes negros, bastones morados)</Spanish>
+                <English>Mountain backpack (black skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_black_black">
+                <Original>Mochila de montaña (esquíes negros, bastones negros)</Original>
+                <Spanish>Mochila de montaña (esquíes negros, bastones negros)</Spanish>
+                <English>Mountain backpack (black skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_black_white">
+                <Original>Mochila de montaña (esquíes negros, bastones blancos)</Original>
+                <Spanish>Mochila de montaña (esquíes negros, bastones blancos)</Spanish>
+                <English>Mountain backpack (black skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_black_m81">
+                <Original>Mochila de montaña (esquíes negros, bastones camuflado M81)</Original>
+                <Spanish>Mochila de montaña (esquíes negros, bastones camuflado M81)</Spanish>
+                <English>Mountain backpack (black skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_black_snow">
+                <Original>Mochila de montaña (esquíes negros, bastones camuflado nieve)</Original>
+                <Spanish>Mochila de montaña (esquíes negros, bastones camuflado nieve)</Spanish>
+                <English>Mountain backpack (black skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_black_wood">
+                <Original>Mochila de montaña (esquíes negros, bastones madera vieja)</Original>
+                <Spanish>Mochila de montaña (esquíes negros, bastones madera vieja)</Spanish>
+                <English>Mountain backpack (black skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_black_none">
+                <Original>Mochila de montaña (esquíes negros, sin bastones)</Original>
+                <Spanish>Mochila de montaña (esquíes negros, sin bastones)</Spanish>
+                <English>Mountain backpack (black skis, no poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_white_rip">
+                <Original>Mochila de montaña (esquíes blancos, bastones morados)</Original>
+                <Spanish>Mochila de montaña (esquíes blancos, bastones morados)</Spanish>
+                <English>Mountain backpack (white skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_white_black">
+                <Original>Mochila de montaña (esquíes blancos, bastones negros)</Original>
+                <Spanish>Mochila de montaña (esquíes blancos, bastones negros)</Spanish>
+                <English>Mountain backpack (white skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_white_white">
+                <Original>Mochila de montaña (esquíes blancos, bastones blancos)</Original>
+                <Spanish>Mochila de montaña (esquíes blancos, bastones blancos)</Spanish>
+                <English>Mountain backpack (white skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_white_m81">
+                <Original>Mochila de montaña (esquíes blancos, bastones camuflado M81)</Original>
+                <Spanish>Mochila de montaña (esquíes blancos, bastones camuflado M81)</Spanish>
+                <English>Mountain backpack (white skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_white_snow">
+                <Original>Mochila de montaña (esquíes blancos, bastones camuflado nieve)</Original>
+                <Spanish>Mochila de montaña (esquíes blancos, bastones camuflado nieve)</Spanish>
+                <English>Mountain backpack (white skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_white_wood">
+                <Original>Mochila de montaña (esquíes blancos, bastones madera vieja)</Original>
+                <Spanish>Mochila de montaña (esquíes blancos, bastones madera vieja)</Spanish>
+                <English>Mountain backpack (white skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_white_none">
+                <Original>Mochila de montaña (esquíes blancos, sin bastones)</Original>
+                <Spanish>Mochila de montaña (esquíes blancos, sin bastones)</Spanish>
+                <English>Mountain backpack (white skis, no poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_m81_rip">
+                <Original>Mochila de montaña (esquíes camuflado M81, bastones morados)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado M81, bastones morados)</Spanish>
+                <English>Mountain backpack (M81 camo skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_m81_black">
+                <Original>Mochila de montaña (esquíes camuflado M81, bastones negros)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado M81, bastones negros)</Spanish>
+                <English>Mountain backpack (M81 camo skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_m81_white">
+                <Original>Mochila de montaña (esquíes camuflado M81, bastones blancos)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado M81, bastones blancos)</Spanish>
+                <English>Mountain backpack (M81 camo skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_m81_m81">
+                <Original>Mochila de montaña (esquíes camuflado M81, bastones camuflado M81)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado M81, bastones camuflado M81)</Spanish>
+                <English>Mountain backpack (M81 camo skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_m81_snow">
+                <Original>Mochila de montaña (esquíes camuflado M81, bastones camuflado nieve)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado M81, bastones camuflado nieve)</Spanish>
+                <English>Mountain backpack (M81 camo skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_m81_wood">
+                <Original>Mochila de montaña (esquíes camuflado M81, bastones madera vieja)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado M81, bastones madera vieja)</Spanish>
+                <English>Mountain backpack (M81 camo skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_m81_none">
+                <Original>Mochila de montaña (esquíes camuflado M81, sin bastones)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado M81, sin bastones)</Spanish>
+                <English>Mountain backpack (M81 camo skis, no poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_snow_rip">
+                <Original>Mochila de montaña (esquíes camuflado nieve, bastones morados)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado nieve, bastones morados)</Spanish>
+                <English>Mountain backpack (snow camo skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_snow_black">
+                <Original>Mochila de montaña (esquíes camuflado nieve, bastones negros)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado nieve, bastones negros)</Spanish>
+                <English>Mountain backpack (snow camo skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_snow_white">
+                <Original>Mochila de montaña (esquíes camuflado nieve, bastones blancos)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado nieve, bastones blancos)</Spanish>
+                <English>Mountain backpack (snow camo skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_snow_m81">
+                <Original>Mochila de montaña (esquíes camuflado nieve, bastones camuflado M81)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado nieve, bastones camuflado M81)</Spanish>
+                <English>Mountain backpack (snow camo skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_snow_snow">
+                <Original>Mochila de montaña (esquíes camuflado nieve, bastones camuflado nieve)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado nieve, bastones camuflado nieve)</Spanish>
+                <English>Mountain backpack (snow camo skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_snow_wood">
+                <Original>Mochila de montaña (esquíes camuflado nieve, bastones madera vieja)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado nieve, bastones madera vieja)</Spanish>
+                <English>Mountain backpack (snow camo skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_snow_none">
+                <Original>Mochila de montaña (esquíes camuflado nieve, sin bastones)</Original>
+                <Spanish>Mochila de montaña (esquíes camuflado nieve, sin bastones)</Spanish>
+                <English>Mountain backpack (snow camo skis, no poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_wood_rip">
+                <Original>Mochila de montaña (esquíes madera vieja, bastones morados)</Original>
+                <Spanish>Mochila de montaña (esquíes madera vieja, bastones morados)</Spanish>
+                <English>Mountain backpack (old wood skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_wood_black">
+                <Original>Mochila de montaña (esquíes madera vieja, bastones negros)</Original>
+                <Spanish>Mochila de montaña (esquíes madera vieja, bastones negros)</Spanish>
+                <English>Mountain backpack (old wood skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_wood_white">
+                <Original>Mochila de montaña (esquíes madera vieja, bastones blancos)</Original>
+                <Spanish>Mochila de montaña (esquíes madera vieja, bastones blancos)</Spanish>
+                <English>Mountain backpack (old wood skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_wood_m81">
+                <Original>Mochila de montaña (esquíes madera vieja, bastones camuflado M81)</Original>
+                <Spanish>Mochila de montaña (esquíes madera vieja, bastones camuflado M81)</Spanish>
+                <English>Mountain backpack (old wood skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_wood_snow">
+                <Original>Mochila de montaña (esquíes madera vieja, bastones camuflado nieve)</Original>
+                <Spanish>Mochila de montaña (esquíes madera vieja, bastones camuflado nieve)</Spanish>
+                <English>Mountain backpack (old wood skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_wood_wood">
+                <Original>Mochila de montaña (esquíes madera vieja, bastones madera vieja)</Original>
+                <Spanish>Mochila de montaña (esquíes madera vieja, bastones madera vieja)</Spanish>
+                <English>Mountain backpack (old wood skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack_wood_none">
+                <Original>Mochila de montaña (esquíes madera vieja, sin bastones)</Original>
+                <Spanish>Mochila de montaña (esquíes madera vieja, sin bastones)</Spanish>
+                <English>Mountain backpack (old wood skis, no poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_rip_rip">
+                <Original>Bolsón (esquíes morados, bastones morados)</Original>
+                <Spanish>Bolsón (esquíes morados, bastones morados)</Spanish>
+                <English>Duffel Bag (purple skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_rip_black">
+                <Original>Bolsón (esquíes morados, bastones negros)</Original>
+                <Spanish>Bolsón (esquíes morados, bastones negros)</Spanish>
+                <English>Duffel Bag (purple skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_rip_white">
+                <Original>Bolsón (esquíes morados, bastones blancos)</Original>
+                <Spanish>Bolsón (esquíes morados, bastones blancos)</Spanish>
+                <English>Duffel Bag (purple skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_rip_m81">
+                <Original>Bolsón (esquíes morados, bastones camuflado M81)</Original>
+                <Spanish>Bolsón (esquíes morados, bastones camuflado M81)</Spanish>
+                <English>Duffel Bag (purple skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_rip_snow">
+                <Original>Bolsón (esquíes morados, bastones camuflado nieve)</Original>
+                <Spanish>Bolsón (esquíes morados, bastones camuflado nieve)</Spanish>
+                <English>Duffel Bag (purple skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_rip_wood">
+                <Original>Bolsón (esquíes morados, bastones madera vieja)</Original>
+                <Spanish>Bolsón (esquíes morados, bastones madera vieja)</Spanish>
+                <English>Duffel Bag (purple skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_rip_none">
+                <Original>Bolsón (esquíes morados, sin bastones)</Original>
+                <Spanish>Bolsón (esquíes morados, sin bastones)</Spanish>
+                <English>Duffel Bag (purple skis, no poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_black_rip">
+                <Original>Bolsón (esquíes negros, bastones morados)</Original>
+                <Spanish>Bolsón (esquíes negros, bastones morados)</Spanish>
+                <English>Duffel Bag (black skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_black_black">
+                <Original>Bolsón (esquíes negros, bastones negros)</Original>
+                <Spanish>Bolsón (esquíes negros, bastones negros)</Spanish>
+                <English>Duffel Bag (black skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_black_white">
+                <Original>Bolsón (esquíes negros, bastones blancos)</Original>
+                <Spanish>Bolsón (esquíes negros, bastones blancos)</Spanish>
+                <English>Duffel Bag (black skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_black_m81">
+                <Original>Bolsón (esquíes negros, bastones camuflado M81)</Original>
+                <Spanish>Bolsón (esquíes negros, bastones camuflado M81)</Spanish>
+                <English>Duffel Bag (black skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_black_snow">
+                <Original>Bolsón (esquíes negros, bastones camuflado nieve)</Original>
+                <Spanish>Bolsón (esquíes negros, bastones camuflado nieve)</Spanish>
+                <English>Duffel Bag (black skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_black_wood">
+                <Original>Bolsón (esquíes negros, bastones madera vieja)</Original>
+                <Spanish>Bolsón (esquíes negros, bastones madera vieja)</Spanish>
+                <English>Duffel Bag (black skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_black_none">
+                <Original>Bolsón (esquíes negros, sin bastones)</Original>
+                <Spanish>Bolsón (esquíes negros, sin bastones)</Spanish>
+                <English>Duffel Bag (black skis, no poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_white_rip">
+                <Original>Bolsón (esquíes blancos, bastones morados)</Original>
+                <Spanish>Bolsón (esquíes blancos, bastones morados)</Spanish>
+                <English>Duffel Bag (white skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_white_black">
+                <Original>Bolsón (esquíes blancos, bastones negros)</Original>
+                <Spanish>Bolsón (esquíes blancos, bastones negros)</Spanish>
+                <English>Duffel Bag (white skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_white_white">
+                <Original>Bolsón (esquíes blancos, bastones blancos)</Original>
+                <Spanish>Bolsón (esquíes blancos, bastones blancos)</Spanish>
+                <English>Duffel Bag (white skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_white_m81">
+                <Original>Bolsón (esquíes blancos, bastones camuflado M81)</Original>
+                <Spanish>Bolsón (esquíes blancos, bastones camuflado M81)</Spanish>
+                <English>Duffel Bag (white skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_white_snow">
+                <Original>Bolsón (esquíes blancos, bastones camuflado nieve)</Original>
+                <Spanish>Bolsón (esquíes blancos, bastones camuflado nieve)</Spanish>
+                <English>Duffel Bag (white skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_white_wood">
+                <Original>Bolsón (esquíes blancos, bastones madera vieja)</Original>
+                <Spanish>Bolsón (esquíes blancos, bastones madera vieja)</Spanish>
+                <English>Duffel Bag (white skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_white_none">
+                <Original>Bolsón (esquíes blancos, sin bastones)</Original>
+                <Spanish>Bolsón (esquíes blancos, sin bastones)</Spanish>
+                <English>Duffel Bag (white skis, no poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_m81_rip">
+                <Original>Bolsón (esquíes camuflado M81, bastones morados)</Original>
+                <Spanish>Bolsón (esquíes camuflado M81, bastones morados)</Spanish>
+                <English>Duffel Bag (M81 camo skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_m81_black">
+                <Original>Bolsón (esquíes camuflado M81, bastones negros)</Original>
+                <Spanish>Bolsón (esquíes camuflado M81, bastones negros)</Spanish>
+                <English>Duffel Bag (M81 camo skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_m81_white">
+                <Original>Bolsón (esquíes camuflado M81, bastones blancos)</Original>
+                <Spanish>Bolsón (esquíes camuflado M81, bastones blancos)</Spanish>
+                <English>Duffel Bag (M81 camo skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_m81_m81">
+                <Original>Bolsón (esquíes camuflado M81, bastones camuflado M81)</Original>
+                <Spanish>Bolsón (esquíes camuflado M81, bastones camuflado M81)</Spanish>
+                <English>Duffel Bag (M81 camo skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_m81_snow">
+                <Original>Bolsón (esquíes camuflado M81, bastones camuflado nieve)</Original>
+                <Spanish>Bolsón (esquíes camuflado M81, bastones camuflado nieve)</Spanish>
+                <English>Duffel Bag (M81 camo skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_m81_wood">
+                <Original>Bolsón (esquíes camuflado M81, bastones madera vieja)</Original>
+                <Spanish>Bolsón (esquíes camuflado M81, bastones madera vieja)</Spanish>
+                <English>Duffel Bag (M81 camo skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_m81_none">
+                <Original>Bolsón (esquíes camuflado M81, sin bastones)</Original>
+                <Spanish>Bolsón (esquíes camuflado M81, sin bastones)</Spanish>
+                <English>Duffel Bag (M81 camo skis, no poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_snow_rip">
+                <Original>Bolsón (esquíes camuflado nieve, bastones morados)</Original>
+                <Spanish>Bolsón (esquíes camuflado nieve, bastones morados)</Spanish>
+                <English>Duffel Bag (snow camo skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_snow_black">
+                <Original>Bolsón (esquíes camuflado nieve, bastones negros)</Original>
+                <Spanish>Bolsón (esquíes camuflado nieve, bastones negros)</Spanish>
+                <English>Duffel Bag (snow camo skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_snow_white">
+                <Original>Bolsón (esquíes camuflado nieve, bastones blancos)</Original>
+                <Spanish>Bolsón (esquíes camuflado nieve, bastones blancos)</Spanish>
+                <English>Duffel Bag (snow camo skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_snow_m81">
+                <Original>Bolsón (esquíes camuflado nieve, bastones camuflado M81)</Original>
+                <Spanish>Bolsón (esquíes camuflado nieve, bastones camuflado M81)</Spanish>
+                <English>Duffel Bag (snow camo skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_snow_snow">
+                <Original>Bolsón (esquíes camuflado nieve, bastones camuflado nieve)</Original>
+                <Spanish>Bolsón (esquíes camuflado nieve, bastones camuflado nieve)</Spanish>
+                <English>Duffel Bag (snow camo skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_snow_wood">
+                <Original>Bolsón (esquíes camuflado nieve, bastones madera vieja)</Original>
+                <Spanish>Bolsón (esquíes camuflado nieve, bastones madera vieja)</Spanish>
+                <English>Duffel Bag (snow camo skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_snow_none">
+                <Original>Bolsón (esquíes camuflado nieve, sin bastones)</Original>
+                <Spanish>Bolsón (esquíes camuflado nieve, sin bastones)</Spanish>
+                <English>Duffel Bag (snow camo skis, no poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_wood_rip">
+                <Original>Bolsón (esquíes madera vieja, bastones morados)</Original>
+                <Spanish>Bolsón (esquíes madera vieja, bastones morados)</Spanish>
+                <English>Duffel Bag (old wood skis, purple poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_wood_black">
+                <Original>Bolsón (esquíes madera vieja, bastones negros)</Original>
+                <Spanish>Bolsón (esquíes madera vieja, bastones negros)</Spanish>
+                <English>Duffel Bag (old wood skis, black poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_wood_white">
+                <Original>Bolsón (esquíes madera vieja, bastones blancos)</Original>
+                <Spanish>Bolsón (esquíes madera vieja, bastones blancos)</Spanish>
+                <English>Duffel Bag (old wood skis, white poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_wood_m81">
+                <Original>Bolsón (esquíes madera vieja, bastones camuflado M81)</Original>
+                <Spanish>Bolsón (esquíes madera vieja, bastones camuflado M81)</Spanish>
+                <English>Duffel Bag (old wood skis, M81 camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_wood_snow">
+                <Original>Bolsón (esquíes madera vieja, bastones camuflado nieve)</Original>
+                <Spanish>Bolsón (esquíes madera vieja, bastones camuflado nieve)</Spanish>
+                <English>Duffel Bag (old wood skis, snow camo poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_wood_wood">
+                <Original>Bolsón (esquíes madera vieja, bastones madera vieja)</Original>
+                <Spanish>Bolsón (esquíes madera vieja, bastones madera vieja)</Spanish>
+                <English>Duffel Bag (old wood skis, old wood poles)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_Pack3_wood_none">
+                <Original>Bolsón (esquíes madera vieja, sin bastones)</Original>
+                <Spanish>Bolsón (esquíes madera vieja, sin bastones)</Spanish>
+                <English>Duffel Bag (old wood skis, no poles)</English>
+            </Key>
+            <!-- /BAG_KEYS -->
             <Key ID="STR_RIP_SKI_KeyToggle">
                 <Original>Ponerse / sacarse los esquíes</Original>
                 <Spanish>Ponerse / sacarse los esquíes</Spanish>
@@ -195,6 +762,121 @@
                 <Original>Al caerse por un choque o un mal aterrizaje te lastimás (piernas o cuerpo), según la velocidad.</Original>
                 <Spanish>Al caerse por un choque o un mal aterrizaje te lastimás (piernas o cuerpo), según la velocidad.</Spanish>
                 <English>Crashing or landing badly injures you (legs or body), depending on speed.</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropSki">
+                <Original>Esquí (morado)</Original>
+                <Spanish>Esquí (morado)</Spanish>
+                <English>Ski (purple)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropPole">
+                <Original>Bastón de esquí (morado)</Original>
+                <Spanish>Bastón de esquí (morado)</Spanish>
+                <English>Ski pole (purple)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropSki_Black">
+                <Original>Esquí (negro)</Original>
+                <Spanish>Esquí (negro)</Spanish>
+                <English>Ski (black)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropPole_Black">
+                <Original>Bastón de esquí (negro)</Original>
+                <Spanish>Bastón de esquí (negro)</Spanish>
+                <English>Ski pole (black)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropSki_White">
+                <Original>Esquí (blanco)</Original>
+                <Spanish>Esquí (blanco)</Spanish>
+                <English>Ski (white)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropPole_White">
+                <Original>Bastón de esquí (blanco)</Original>
+                <Spanish>Bastón de esquí (blanco)</Spanish>
+                <English>Ski pole (white)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropSki_M81">
+                <Original>Esquí (camuflado M81)</Original>
+                <Spanish>Esquí (camuflado M81)</Spanish>
+                <English>Ski (M81 camo)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropPole_M81">
+                <Original>Bastón de esquí (camuflado M81)</Original>
+                <Spanish>Bastón de esquí (camuflado M81)</Spanish>
+                <English>Ski pole (M81 camo)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropSki_Snow">
+                <Original>Esquí (camuflado nieve)</Original>
+                <Spanish>Esquí (camuflado nieve)</Spanish>
+                <English>Ski (snow camo)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropPole_Snow">
+                <Original>Bastón de esquí (camuflado nieve)</Original>
+                <Spanish>Bastón de esquí (camuflado nieve)</Spanish>
+                <English>Ski pole (snow camo)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropSki_Wood">
+                <Original>Esquí (madera vieja)</Original>
+                <Spanish>Esquí (madera vieja)</Spanish>
+                <English>Ski (old wood)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_PropPole_Wood">
+                <Original>Bastón de esquí (madera vieja)</Original>
+                <Spanish>Bastón de esquí (madera vieja)</Spanish>
+                <English>Ski pole (old wood)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetVol">
+                <Original>Volumen del deslizamiento (%)</Original>
+                <Spanish>Volumen del deslizamiento (%)</Spanish>
+                <English>Sliding sound volume (%)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_SetVolTip">
+                <Original>Volumen del sonido de los esquíes sobre la nieve, tuyos y de los demás. 0 = sin sonido. Lo elige cada jugador.</Original>
+                <Spanish>Volumen del sonido de los esquíes sobre la nieve, tuyos y de los demás. 0 = sin sonido. Lo elige cada jugador.</Spanish>
+                <English>Volume of the skis sliding on snow (yours and other players'). 0 = muted. Each player sets their own.</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_KeyRest">
+            <Original>Apoyo de tiro en los bastones</Original>
+            <Spanish>Apoyo de tiro en los bastones</Spanish>
+            <English>Rest weapon on the poles</English>
+        </Key>
+        <Key ID="STR_RIP_SKI_RestNoGun">
+            <Original>Sacá el arma para apoyarte en los bastones</Original>
+            <Spanish>Sacá el arma para apoyarte en los bastones</Spanish>
+            <English>Draw your weapon to rest it on the poles</English>
+        </Key>
+        <Key ID="STR_RIP_SKI_RestNoPoles">
+            <Original>Necesitás los bastones para apoyarte</Original>
+            <Spanish>Necesitás los bastones para apoyarte</Spanish>
+            <English>You need the poles to rest your weapon</English>
+        </Key>
+        <Key ID="STR_RIP_SKI_RestMoving">
+            <Original>Frená para apoyarte en los bastones</Original>
+            <Spanish>Frená para apoyarte en los bastones</Spanish>
+            <English>Stop to rest your weapon on the poles</English>
+        </Key>
+        <Key ID="STR_RIP_SKI_KeyKneel">
+            <Original>Apoyado en los bastones: de pie / rodilla en tierra</Original>
+            <Spanish>Apoyado en los bastones: de pie / rodilla en tierra</Spanish>
+            <English>Resting on the poles: stand / kneel</English>
+        </Key>
+        <Key ID="STR_RIP_SKI_KeyGun">
+                <Original>Sacar / guardar el arma (esquiando)</Original>
+                <Spanish>Sacar / guardar el arma (esquiando)</Spanish>
+                <English>Draw / holster weapon (while skiing)</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_GunDraw">
+                <Original>Sacar el arma</Original>
+                <Spanish>Sacar el arma</Spanish>
+                <English>Draw weapon</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_GunHolster">
+                <Original>Guardar el arma</Original>
+                <Spanish>Guardar el arma</Spanish>
+                <English>Holster weapon</English>
+            </Key>
+            <Key ID="STR_RIP_SKI_NoGun">
+                <Original>No tenés un arma principal para sacar.</Original>
+                <Spanish>No tenés un arma principal para sacar.</Spanish>
+                <English>You have no primary weapon to draw.</English>
             </Key>
         </Container>
     </Package>
