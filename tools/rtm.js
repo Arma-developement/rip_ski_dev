@@ -157,18 +157,22 @@ if (!outFile) {
     let minY = Infinity;
     r.frames.forEach((_, f) => r.bones.forEach((_, b) => { minY = Math.min(minY, pos(f, b)[1]); }));
     console.log('lowest bone Y over all frames:', minY.toFixed(3));
-} else if (dyArg === 'reset') {
-    // node rtm.js in.rtm out.rtm reset <bones>: those bones get no rotation and no offset in every frame,
-    // i.e. they stay where the skeleton puts them (the launcher slung on the back, as in the ski poses)
+} else if (dyArg === 'copy') {
+    // node rtm.js in.rtm out.rtm copy <bones> <source.rtm>: those bones take their value from the source's first
+    // frame, in every frame. Note "no rotation, no offset" is NOT a neutral pose for every bone: the launcher's
+    // zero is a spot about 1 m to the side, lying flat; every Arma animation moves it onto the back.
     const names = (boneArg || '').split(',').filter(Boolean);
-    if (!names.length) throw new Error('reset needs a bone list');
-    const idx = names.map(n => { const i = r.bones.indexOf(n); if (i < 0) throw new Error('no bone ' + n); return i; });
-    for (const fr of r.frames) for (const b of idx) {
-        [0, 0, 0, 16384].forEach((v, k) => fr.data.writeInt16LE(v, b * 14 + 2 * k));
-        [0, 1, 2].forEach(k => fr.data.writeUInt16LE(0, b * 14 + 8 + 2 * k));
+    const srcFile = process.argv[6];
+    if (!names.length || !srcFile) throw new Error('copy needs a bone list and a source rtm');
+    const s = parse(fs.readFileSync(srcFile));
+    for (const n of names) {
+        const b = r.bones.indexOf(n), sb = s.bones.indexOf(n);
+        if (b < 0 || sb < 0) throw new Error('no bone ' + n);
+        const val = s.frames[0].data.subarray(sb * 14, sb * 14 + 14);
+        for (const fr of r.frames) val.copy(fr.data, b * 14);
     }
     fs.writeFileSync(outFile, write(buf, r));
-    console.log(`wrote ${outFile}: ${names.join(',')} reset in ${r.nFrames} frames`);
+    console.log(`wrote ${outFile}: ${names.join(',')} copied from ${srcFile} into ${r.nFrames} frames`);
 } else {
     const dy = parseFloat(dyArg);
     const names = (boneArg || 'pelvis').split(',');
