@@ -149,13 +149,26 @@ const pos = (f, b) => [0, 1, 2].map(k => halfToFloat(r.frames[f].data.readUInt16
 if (!outFile) {
     const times = []; for (let i = 0; i < r.times.count; i++) times.push(r.times.data.readFloatLE(i * 4));
     console.log({ disp: r.disp, nFrames: r.nFrames, nBones: r.bones.length, times });
-    for (const name of ['pelvis', 'head', 'leftfoot', 'rightfoot', 'lefttoebase', 'righttoebase', 'lefthand']) {
+    const quat = (f, b) => [0, 1, 2, 3].map(k => r.frames[f].data.readInt16LE(b * 14 + 2 * k) / 16384);
+    for (const name of ['pelvis', 'spine3', 'head', 'leftfoot', 'rightfoot', 'lefttoebase', 'righttoebase', 'lefthand', 'weapon', 'launcher']) {
         const b = r.bones.indexOf(name);
-        if (b >= 0) console.log(name.padEnd(13), r.frames.map((_, f) => pos(f, b).map(v => v.toFixed(3)).join(', ')).join(' | '));
+        if (b >= 0) console.log(name.padEnd(13), r.frames.map((_, f) => 't ' + pos(f, b).map(v => v.toFixed(3)).join(', ') + '  q ' + quat(f, b).map(v => v.toFixed(3)).join(', ')).join(' | '));
     }
     let minY = Infinity;
     r.frames.forEach((_, f) => r.bones.forEach((_, b) => { minY = Math.min(minY, pos(f, b)[1]); }));
     console.log('lowest bone Y over all frames:', minY.toFixed(3));
+} else if (dyArg === 'reset') {
+    // node rtm.js in.rtm out.rtm reset <bones>: those bones get no rotation and no offset in every frame,
+    // i.e. they stay where the skeleton puts them (the launcher slung on the back, as in the ski poses)
+    const names = (boneArg || '').split(',').filter(Boolean);
+    if (!names.length) throw new Error('reset needs a bone list');
+    const idx = names.map(n => { const i = r.bones.indexOf(n); if (i < 0) throw new Error('no bone ' + n); return i; });
+    for (const fr of r.frames) for (const b of idx) {
+        [0, 0, 0, 16384].forEach((v, k) => fr.data.writeInt16LE(v, b * 14 + 2 * k));
+        [0, 1, 2].forEach(k => fr.data.writeUInt16LE(0, b * 14 + 8 + 2 * k));
+    }
+    fs.writeFileSync(outFile, write(buf, r));
+    console.log(`wrote ${outFile}: ${names.join(',')} reset in ${r.nFrames} frames`);
 } else {
     const dy = parseFloat(dyArg);
     const names = (boneArg || 'pelvis').split(',');

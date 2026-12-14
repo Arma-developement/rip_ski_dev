@@ -29,6 +29,11 @@ if (!local _car && {time > (_st getOrDefault ["ownT", 0])}) then {
     [_car, clientOwner] remoteExec ["setOwner", 2];
 };
 private _k = RIP_SKI_carUp + RIP_SKI_ffvAdj;   // el proxy de la posicion de tiro esta RIP_SKI_carUp m abajo del portador
-_car setVectorDirAndUp [[sin _h, cos _h, 0], [0, 0, 1]];
-_car setPosWorld (_pos vectorAdd [0, 0, _k]);
-_car setVelocity _vel;
+// MP FIX: like the skier on foot, the carrier gets position, direction and REAL velocity in ONE update, so
+// other clients predict it between network updates (setDir/setPosWorld/setVelocity apart made it stutter).
+// setVelocityTransformation takes getPosASL positions; the carrier always stands upright, so the gap
+// between its getPosWorld (model centre, what _k is measured to) and getPosASL is a fixed offset.
+private _off = (getPosWorld _car) vectorDiff (getPosASL _car);
+private _p = (_pos vectorAdd [0, 0, _k]) vectorDiff _off;
+private _d = [sin _h, cos _h, 0];
+_car setVelocityTransformation [_p, _p, _vel, _vel, _d, _d, [0, 0, 1], [0, 0, 1], 1];
