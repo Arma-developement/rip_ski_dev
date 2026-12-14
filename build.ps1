@@ -16,8 +16,11 @@ Copy-Item -Recurse (Join-Path $PSScriptRoot 'rip_ski') "$stage\addons\ski"
 # HEMTT's own prefix file and settings (Roul's $PBOPREFIX$ is in Mikero's format)
 Remove-Item "$stage\addons\ski\`$PBOPREFIX`$.txt"
 Set-Content "$stage\addons\ski\`$PBOPREFIX`$.txt" 'rip_ski'
+# build products left by unpacking Roul's PBO: HEMTT makes fresh texture headers, and the game reads stringtable.xml
+Remove-Item -ErrorAction SilentlyContinue "$stage\addons\ski\texHeaders.bin", "$stage\addons\ski\stringtable.bin"
+# Roul's models come binarised (ODOL) and his own way: pack them as they are
 Set-Content "$stage\addons\ski\addon.toml" "[binarize]`nenabled = false"
-Set-Content "$stage\.hemtt\project.toml" "name = `"RIP Ski (MP fix)`"`nprefix = `"rip`"`n`n[version]`nmajor = 0`nminor = 0`npatch = 1`ngit_hash = 0`n`n[hemtt.build]`noptional_mod_folders = false`n`n[hemtt.release]`narchive = false"
+Set-Content "$stage\.hemtt\project.toml" "name = `"RIP Ski (dev)`"`nprefix = `"rip`"`n`n[version]`nmajor = 0`nminor = 0`npatch = 2`ngit_hash = 0`n`n[hemtt.build]`noptional_mod_folders = false`n`n[hemtt.release]`narchive = false"
 
 Push-Location $stage
 try {
